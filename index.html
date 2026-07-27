@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TELVYN — Forged in Silence | Luxury Artisan Shop</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore Telvyn's curated collection of bespoke silent mechanical keyboards, hand-forged Damascus knives, noise-canceling headphones, and luxury timepieces. Crafted in silence, designed for perfection.">
+  <meta name="keywords" content="luxury shopping, premium mechanical keyboard, Damascus steel knife, planar headphones, luxury watch, forged, custom keyboard">
+  <meta name="author" content="Telvyn">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- Header & Navigation -->
+  <header id="main-header" class="site-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <a href="#" class="logo-link" id="logo-trigger">
+          <!-- Logo Symbol: Inspired by the T-tree design -->
+          <div class="logo-icon-svg">
+            <svg viewBox="0 0 100 120" width="36" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M50 10V105" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+              <path d="M20 30C35 30 45 25 50 10C55 25 65 30 80 30" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+              <path d="M50 45C42 43 32 46 28 52C24 58 26 65 33 68C40 70 48 64 50 55" stroke="#C5A880" stroke-width="2" stroke-linecap="round"/>
+              <path d="M50 45C58 43 68 46 72 52C76 58 74 65 67 68C60 70 52 64 50 55" stroke="#C5A880" stroke-width="2" stroke-linecap="round"/>
+              <path d="M50 68C40 68 30 73 25 82C20 91 22 100 32 102C42 104 48 95 50 85" stroke="#C5A880" stroke-width="2" stroke-linecap="round"/>
+              <path d="M50 68C60 68 70 73 75 82C80 91 78 100 68 102C58 104 52 95 50 85" stroke="#C5A880" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="50" cy="10" r="2" fill="#E2E8F0"/>
+              <path d="M15 105C30 105 40 108 50 115C60 108 70 105 85 105" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="brand-name">TELVYN</span>
+            <span class="brand-tagline">Forged in Silence</span>
+          </div>
+        </a>
+      </div>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#hero" class="nav-item active">Home</a>
+        <a href="#catalog" class="nav-item">Catalog</a>
+        <a href="#forge" class="nav-item" id="forge-nav-link">The Forge</a>
+        <a href="#about" class="nav-item">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="text" placeholder="Search products..." id="search-input">
+          <button type="submit" class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        
+        <button class="cart-trigger" id="cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-briefcase"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg" style="background-image: linear-gradient(rgba(11, 11, 12, 0.75), rgba(11, 11, 12, 0.95)), url('assets/hero_banner.png');"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">TELVYN</h1>
+      <div class="hero-divider"></div>
+      <p class="hero-subtitle">FORGED IN SILENCE</p>
+      <p class="hero-desc">
+        Bespoke mechanical tools, kitchen blades, and audio gear built using artisanal methods. No noise, no compromise—only perfect execution.
+      </p>
+      <div class="hero-buttons">
+        <a href="#catalog" class="btn btn-primary btn-glow">Explore Catalog</a>
+        <a href="#forge" class="btn btn-secondary">Bespoke Custom Forge</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <a href="#catalog" class="scroll-arrow"><i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+  </section>
+
+  <!-- Main Store Catalog -->
+  <section id="catalog" class="store-section reveal-on-scroll">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">The Curated Collection</h2>
+        <p class="section-subtitle">Exquisite materials meets silent precision.</p>
+      </div>
+
+      <!-- Search, Filters and Sorting -->
+      <div class="catalog-controls">
+        <div class="filter-group">
+          <button class="filter-chip active" data-category="all">All Items</button>
+          <button class="filter-chip" data-category="keyboards">Keyboards</button>
+          <button class="filter-chip" data-category="cutlery">Blades</button>
+          <button class="filter-chip" data-category="audio">Audio</button>
+          <button class="filter-chip" data-category="timepieces">Time</button>
+          <button class="filter-chip" data-category="leather">Leather</button>
+          <button class="filter-chip" data-category="gear">Gear</button>
+          <button class="filter-chip" data-category="acoustics">Acoustics</button>
+          <button class="filter-chip" data-category="writing">Writing</button>
+        </div>
+        
+        <div class="sort-group">
+          <label for="sort-select">Sort By</label>
+          <select id="sort-select" class="custom-select">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Rating: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="product-grid" id="product-grid">
+        <!-- JS generates cards here -->
+        <div class="grid-loader">
+          <div class="spinner"></div>
+          <p>Analyzing the vault...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Forge Customizer Section -->
+  <section id="forge" class="forge-section reveal-on-scroll">
+    <div class="forge-bg-overlay"></div>
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">The Custom Forge</h2>
+        <p class="section-subtitle">Configure your bespoke tools of silence. Handcrafted to order.</p>
+      </div>
+
+      <div class="forge-container">
+        <!-- Interactive Preview -->
+        <div class="forge-preview-panel">
+          <div class="preview-glow-ring"></div>
+          <div class="preview-title">Forge Output Preview</div>
+          <div class="interactive-preview-canvas" id="forge-preview-canvas">
+            <!-- Dynamic Vector Render -->
+            <div id="keyboard-vector" class="vector-model">
+              <!-- Keyboard SVG preview -->
+              <svg viewBox="0 0 400 200" width="100%" height="100%">
+                <defs>
+                  <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+                    <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+                  </filter>
+                  <linearGradient id="metal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#4a4d52"/>
+                    <stop offset="50%" stop-color="#2d3033"/>
+                    <stop offset="100%" stop-color="#151719"/>
+                  </linearGradient>
+                </defs>
+                <!-- Outer Case -->
+                <rect id="kb-case" x="20" y="30" width="360" height="140" rx="10" fill="url(#metal-grad)" filter="url(#shadow)" stroke="#4a4d52" stroke-width="2"/>
+                <!-- Inner Plate -->
+                <rect id="kb-plate" x="30" y="40" width="340" height="120" rx="6" fill="#1b1c1e" stroke="#333" stroke-width="1"/>
+                <!-- Custom Keys Grid -->
+                <g id="kb-keys" fill="#2d3033" stroke="#121214" stroke-width="1">
+                  <!-- Row 1 -->
+                  <rect x="36" y="46" width="20" height="20" rx="3"/>
+                  <rect x="58" y="46" width="20" height="20" rx="3"/>
+                  <rect x="80" y="46" width="20" height="20" rx="3"/>
+                  <rect x="102" y="46" width="20" height="20" rx="3"/>
+                  <rect x="124" y="46" width="20" height="20" rx="3"/>
+                  <rect x="146" y="46" width="20" height="20" rx="3"/>
+                  <rect x="168" y="46" width="20" height="20" rx="3"/>
+                  <rect x="190" y="46" width="20" height="20" rx="3"/>
+                  <rect x="212" y="46" width="20" height="20" rx="3"/>
+                  <rect x="234" y="46" width="20" height="20" rx="3"/>
+                  <rect x="256" y="46" width="20" height="20" rx="3"/>
+                  <rect x="278" y="46" width="20" height="20" rx="3"/>
+                  <rect x="300" y="46" width="20" height="20" rx="3"/>
+                  <rect x="322" y="46" width="42" height="20" rx="3"/>
+                  <!-- Row 2 -->
+                  <rect x="36" y="68" width="30" height="20" rx="3"/>
+                  <rect x="68" y="68" width="20" height="20" rx="3"/>
+                  <rect x="90" y="68" width="20" height="20" rx="3"/>
+                  <rect x="112" y="68" width="20" height="20" rx="3"/>
+                  <rect x="134" y="68" width="20" height="20" rx="3"/>
+                  <rect x="156" y="68" width="20" height="20" rx="3"/>
+                  <rect x="178" y="68" width="20" height="20" rx="3"/>
+                  <rect x="200" y="68" width="20" height="20" rx="3"/>
+                  <rect x="222" y="68" width="20" height="20" rx="3"/>
+                  <rect x="244" y="68" width="20" height="20" rx="3"/>
+                  <rect x="266" y="68" width="20" height="20" rx="3"/>
+                  <rect x="288" y="68" width="20" height="20" rx="3"/>
+                  <rect x="310" y="68" width="20" height="20" rx="3"/>
+                  <rect x="332" y="68" width="32" height="20" rx="3"/>
+                  <!-- Row 3 -->
+                  <rect x="36" y="90" width="36" height="20" rx="3"/>
+                  <rect x="74" y="90" width="20" height="20" rx="3"/>
+                  <rect x="96" y="90" width="20" height="20" rx="3"/>
+                  <rect x="118" y="90" width="20" height="20" rx="3"/>
+                  <rect x="140" y="90" width="20" height="20" rx="3"/>
+                  <rect x="162" y="90" width="20" height="20" rx="3" fill="#C5A880"/> <!-- Accent Key -->
+                  <rect x="184" y="90" width="20" height="20" rx="3"/>
+                  <rect x="206" y="90" width="20" height="20" rx="3"/>
+                  <rect x="228" y="90" width="20" height="20" rx="3"/>
+                  <rect x="250" y="90" width="20" height="20" rx="3"/>
+                  <rect x="272" y="90" width="20" height="20" rx="3"/>
+                  <rect x="294" y="90" width="20" height="20" rx="3"/>
+                  <rect x="316" y="90" width="48" height="20" rx="3"/>
+                  <!-- Row 4 (Spacebar row) -->
+                  <rect x="36" y="112" width="32" height="20" rx="3"/>
+                  <rect x="70" y="112" width="22" height="20" rx="3"/>
+                  <rect x="94" y="112" width="22" height="20" rx="3"/>
+                  <rect x="118" y="112" width="138" height="20" rx="3" id="kb-space"/> <!-- Spacebar -->
+                  <rect x="258" y="112" width="22" height="20" rx="3"/>
+                  <rect x="282" y="112" width="22" height="20" rx="3"/>
+                  <rect x="306" y="112" width="22" height="20" rx="3"/>
+                  <rect x="330" y="112" width="34" height="20" rx="3"/>
+                  <!-- Arrow Keys -->
+                  <rect x="282" y="134" width="22" height="20" rx="3"/>
+                  <rect x="306" y="134" width="22" height="20" rx="3" id="kb-arrow-down"/>
+                  <rect x="330" y="134" width="22" height="20" rx="3"/>
+                  <rect x="306" y="112" width="22" height="20" rx="3" style="display:none;"/>
+                </g>
+                <!-- Engraving Text -->
+                <text id="kb-engraving" x="187" y="125" fill="#1b1c1e" font-family="Montserrat" font-weight="600" font-size="8" text-anchor="middle" letter-spacing="1"></text>
+              </svg>
+            </div>
+
+            <div id="knife-vector" class="vector-model" style="display:none;">
+              <!-- Knife SVG preview -->
+              <svg viewBox="0 0 400 200" width="100%" height="100%">
+                <defs>
+                  <linearGradient id="blade-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#b0b5bc"/>
+                    <stop offset="30%" stop-color="#70747a"/>
+                    <stop offset="70%" stop-color="#4e5156"/>
+                    <stop offset="100%" stop-color="#222426"/>
+                  </linearGradient>
+                  <!-- Damascus Damascus pattern overlay using lines -->
+                  <pattern id="damascus-pat" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 0,10 Q 10,0 20,10 T 40,10 M 0,20 Q 10,10 20,20 T 40,20 M 0,30 Q 10,20 20,30 T 40,30" fill="none" stroke="#2a2c2f" stroke-width="1" opacity="0.4"/>
+                    <path d="M 0,5 Q 15,15 30,5 T 60,5" fill="none" stroke="#121314" stroke-width="1.5" opacity="0.3"/>
+                  </pattern>
+                  <linearGradient id="handle-wood" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#3d2314"/>
+                    <stop offset="50%" stop-color="#1f1007"/>
+                    <stop offset="100%" stop-color="#0a0502"/>
+                  </linearGradient>
+                </defs>
+                <!-- Knife Blade Group -->
+                <g filter="url(#shadow)">
+                  <!-- Main Blade shape -->
+                  <path id="k-blade" d="M 30,95 C 100,95 240,90 280,75 C 240,110 150,115 100,115 C 80,115 78,103 76,98 Z" fill="url(#blade-grad)"/>
+                  <path id="k-blade-damascus" d="M 30,95 C 100,95 240,90 280,75 C 240,110 150,115 100,115 C 80,115 78,103 76,98 Z" fill="url(#damascus-pat)" style="mix-blend-mode: overlay;"/>
+                  
+                  <!-- Bolster/Collar (Copper/Brass) -->
+                  <rect id="k-bolster" x="278" y="77" width="12" height="23" rx="2" fill="#d4af37"/>
+                  
+                  <!-- Handle -->
+                  <path id="k-handle" d="M 290,80 C 310,79 340,78 375,82 C 380,83 382,90 380,95 C 375,100 350,101 320,99 C 305,98 295,99 290,98 Z" fill="url(#handle-wood)"/>
+                  
+                  <!-- Handle Pins -->
+                  <circle cx="315" cy="89" r="2.5" fill="#d4af37" id="pin-1"/>
+                  <circle cx="350" cy="90" r="2.5" fill="#d4af37" id="pin-2"/>
+                  
+                  <!-- Engraving Text on Blade -->
+                  <text id="k-engraving" x="150" y="103" fill="#1b1c1e" font-family="Cinzel" font-weight="600" font-size="7" opacity="0.65" letter-spacing="1.5"></text>
+                </g>
+              </svg>
+            </div>
+          </div>
+          
+          <div class="forge-live-specs">
+            <div class="spec-row"><span>Base Tool:</span> <strong id="spec-base-name">Stealth Mechanical Keyboard</strong></div>
+            <div class="spec-row"><span>Body Material:</span> <strong id="spec-body-mat">CNC-Milled Aluminum</strong></div>
+            <div class="spec-row"><span>Accent/Internal:</span> <strong id="spec-accent-mat">Silent Linear Black Switches</strong></div>
+            <div class="spec-row"><span>Engraving:</span> <strong id="spec-engrave-text">—</strong></div>
+          </div>
+        </div>
+
+        <!-- Customizer Options Panel -->
+        <div class="forge-config-panel">
+          <div class="option-section">
+            <h3 class="option-title">1. Select Core Artifact</h3>
+            <div class="option-grid-2">
+              <div class="option-card active" data-product="keyboard">
+                <i class="fa-solid fa-keyboard option-icon"></i>
+                <div class="option-card-title">Silent Keyboard</div>
+                <div class="option-card-desc">Bespoke CNC keys</div>
+              </div>
+              <div class="option-card" data-product="knife">
+                <i class="fa-solid fa-knife-blade option-icon"></i>
+                <div class="option-card-title">Whisper Blade</div>
+                <div class="option-card-desc">Damascus steel chef knife</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="option-section">
+            <h3 class="option-title" id="options-group-1-title">2. Case Material</h3>
+            <div class="option-grid-3" id="options-group-1-container">
+              <!-- Dynamically populated options for selected core item -->
+            </div>
+          </div>
+
+          <div class="option-section">
+            <h3 class="option-title" id="options-group-2-title">3. Switch Type</h3>
+            <div class="option-grid-3" id="options-group-2-container">
+              <!-- Dynamically populated options for selected core item -->
+            </div>
+          </div>
+
+          <div class="option-section">
+            <h3 class="option-title">4. Blade Engraving (Optional)</h3>
+            <div class="engraving-input-box">
+              <input type="text" id="engrave-input" placeholder="Enter custom initials (max 6 characters)" maxlength="6">
+              <span class="input-limit" id="engrave-char-count">0/6</span>
+            </div>
+            <p class="engrave-disclaimer">Initials will be micro-engraved using fiber lasers into the metal housing/blade.</p>
+          </div>
+
+          <div class="forge-pricing-area">
+            <div class="forge-price-label">Estimated Forge Value</div>
+            <div class="forge-price-value" id="forge-total-price">$349.00</div>
+            <button class="btn btn-primary btn-block btn-glow" id="forge-add-cart">
+              <i class="fa-solid fa-fire-burner"></i> Forge & Add to Collection
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About and Artisan Brand Philosophy -->
+  <section id="about" class="about-section reveal-on-scroll">
+    <div class="about-bg"></div>
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-text-panel">
+          <h2 class="about-title">The Philosophy of Silence</h2>
+          <p class="about-lead">In a loud world, true luxury whispers. It does not demand attention; it commands it through silent perfection.</p>
+          <div class="about-paragraph">
+            <p>Telvyn was born in a remote mountain forge, founded by artisans who believed that the constant noise of the modern world degrades our focus and our tools. We produce highly functional everyday items—keyboards we type on for hours, knives we cook with, headphones that shield our ears—engineered to perform in absolute silence.</p>
+            <p>Each tool is numbered, certified, and "Forged in Silence." We select dampening metals, grain-matched ancient bog oaks, and advanced silent switches to ensure your environment remains a sanctuary of deep work and creativity.</p>
+          </div>
+          <div class="artisan-badges">
+            <div class="badge-item">
+              <i class="fa-solid fa-feather-pointed"></i>
+              <span>Decibel Neutral</span>
+            </div>
+            <div class="badge-item">
+              <i class="fa-solid fa-gem"></i>
+              <span>Artisanal Sourcing</span>
+            </div>
+            <div class="badge-item">
+              <i class="fa-solid fa-signature"></i>
+              <span>Numbered Runs</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-stats-panel">
+          <div class="stat-card">
+            <div class="stat-num" id="stat-run">001 / 100</div>
+            <div class="stat-label">Active Batch Limit</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">0 dB</div>
+            <div class="stat-label">Operating Target Noise</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">48 Hrs</div>
+            <div class="stat-label">Forging Time per Blade</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand-info">
+          <div class="footer-logo">
+            <span class="logo-txt">TELVYN</span>
+          </div>
+          <p class="footer-desc">Crafting premium acoustic-neutral tools and accessories for the quiet purist. Forged with honor, built in silence.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="#catalog">The Curated Line</a></li>
+            <li><a href="#forge">Bespoke Forge</a></li>
+            <li><a href="#about">Our Manifesto</a></li>
+            <li><a href="#">Limited Runs Registry</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Bespoke Servicing</a></li>
+            <li><a href="#">Lifetime Guarantee</a></li>
+            <li><a href="#">Shipping Registry</a></li>
+            <li><a href="#">Contact Artisan Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>The Registry</h4>
+          <p>Subscribe to be notified of upcoming limited-batch releases (Strictly limited to 100 copies per batch).</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Your secure email..." required id="newsletter-email">
+            <button type="submit" class="btn btn-primary">Enlist</button>
+          </form>
+          <div id="newsletter-success" class="newsletter-success-msg">Your address has been inscribed. Welcome to the quiet list.</div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 TELVYN Forged in Silence. All rights preserved. Made in Silent Collaboration.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Manifesto</a>
+          <a href="#">Terms of Forge</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- Shopping Cart Drawer (Slides from Right) -->
+  <div class="cart-drawer-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3>The Collection Wallet</h3>
+      <button class="cart-close" id="cart-close-btn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    
+    <div class="cart-content-area">
+      <!-- Items Container -->
+      <div class="cart-items" id="cart-items-container">
+        <!-- JS inserts items here -->
+      </div>
+      
+      <!-- Cart Footer -->
+      <div class="cart-footer">
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <span class="subtotal-amount" id="cart-subtotal-val">$0.00</span>
+        </div>
+        <p class="cart-shipping-note">Premium insured shipping is complimentary for registered collectors.</p>
+        <button class="btn btn-primary btn-block btn-glow" id="checkout-trigger-btn">
+          Proceed to Inscription
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Details Modal -->
+  <div class="modal-overlay" id="product-modal">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-grid" id="modal-product-content">
+        <!-- Dynamic content via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-Step Checkout Modal -->
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="checkout-container">
+      <button class="modal-close" id="checkout-close-btn" aria-label="Close checkout"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="checkout-header">
+        <h2 class="checkout-title">Securing Your Inscription</h2>
+        <!-- Step Indicator -->
+        <div class="checkout-steps">
+          <div class="step-badge active" id="badge-step-1">1. Review</div>
+          <div class="step-line"></div>
+          <div class="step-badge" id="badge-step-2">2. Destination</div>
+          <div class="step-line"></div>
+          <div class="step-badge" id="badge-step-3">3. Offering</div>
+          <div class="step-line"></div>
+          <div class="step-badge" id="badge-step-4">4. Inscribed</div>
+        </div>
+      </div>
+      
+      <div class="checkout-body">
+        
+        <!-- Step 1: Summary Review -->
+        <div class="checkout-step-panel active" id="panel-step-1">
+          <h3 class="step-heading">Verify Your Artifact Selection</h3>
+          <div class="checkout-summary-list" id="checkout-items-list">
+            <!-- JS inserts cart list summary -->
+          </div>
+          <div class="checkout-prices">
+            <div class="price-row"><span>Insured Delivery</span> <span class="free-badge">Complimentary</span></div>
+            <div class="price-row total-row"><span>Total Investment</span> <strong id="checkout-total-price-1">$0.00</strong></div>
+          </div>
+          <div class="step-actions">
+            <button class="btn btn-secondary" id="checkout-cancel-1">Return to Shop</button>
+            <button class="btn btn-primary" id="checkout-next-1">Next: Shipping Details</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Shipping Destination -->
+        <form class="checkout-step-panel" id="panel-step-2">
+          <h3 class="step-heading">Shipping Coordinates</h3>
+          <div class="form-grid">
+            <div class="form-group colspan-2">
+              <label for="ship-name">Full Legal Name</label>
+              <input type="text" id="ship-name" placeholder="Johnathan Doe" required>
+            </div>
+            <div class="form-group colspan-2">
+              <label for="ship-email">Secure Email Address</label>
+              <input type="email" id="ship-email" placeholder="john@example.com" required>
+              <span class="input-hint">For encrypted receipt & shipping notifications.</span>
+            </div>
+            <div class="form-group colspan-2">
+              <label for="ship-address">Street Address</label>
+              <input type="text" id="ship-address" placeholder="128 Obsidian Way, Apt 4C" required>
+            </div>
+            <div class="form-group">
+              <label for="ship-city">City</label>
+              <input type="text" id="ship-city" placeholder="Geneva" required>
+            </div>
+            <div class="form-group">
+              <label for="ship-postal">Postal Code</label>
+              <input type="text" id="ship-postal" placeholder="CH-1201" required>
+            </div>
+            <div class="form-group colspan-2">
+              <label for="ship-country">Country</label>
+              <select id="ship-country" required>
+                <option value="US">United States</option>
+                <option value="CH" selected>Switzerland</option>
+                <option value="GB">United Kingdom</option>
+                <option value="JP">Japan</option>
+                <option value="DE">Germany</option>
+              </select>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-secondary" id="checkout-prev-2">Back to Review</button>
+            <button type="submit" class="btn btn-primary" id="checkout-next-2">Next: Payment Details</button>
+          </div>
+        </form>
+
+        <!-- Step 3: Payment Offering -->
+        <form class="checkout-step-panel" id="panel-step-3">
+          <h3 class="step-heading">Secure Offering Details</h3>
+          
+          <div class="payment-card-visual">
+            <div class="payment-card-chip"></div>
+            <div class="payment-card-number-display" id="card-num-preview">•••• •••• •••• ••••</div>
+            <div class="payment-card-bottom">
+              <div>
+                <div class="payment-card-label">HOLDER</div>
+                <div class="payment-card-val-display" id="card-holder-preview">COLLECTOR NAME</div>
+              </div>
+              <div>
+                <div class="payment-card-label">EXPIRES</div>
+                <div class="payment-card-val-display" id="card-expiry-preview">MM/YY</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group colspan-2">
+              <label for="pay-name">Name on Card</label>
+              <input type="text" id="pay-name" placeholder="Johnathan Doe" required>
+            </div>
+            <div class="form-group colspan-2">
+              <label for="pay-card">Card Number</label>
+              <div class="card-input-wrapper">
+                <input type="text" id="pay-card" placeholder="4111 2222 3333 4444" maxlength="19" required>
+                <i class="fa-solid fa-credit-card input-icon-right"></i>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="pay-expiry">Expiry Date</label>
+              <input type="text" id="pay-expiry" placeholder="MM/YY" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label for="pay-cvv">CVV Code</label>
+              <input type="password" id="pay-cvv" placeholder="•••" maxlength="4" required>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-secondary" id="checkout-prev-3">Back to Shipping</button>
+            <button type="submit" class="btn btn-primary btn-glow" id="checkout-submit-btn">
+              <i class="fa-solid fa-lock"></i> Inscribe & Authorize
+            </button>
+          </div>
+        </form>
+
+        <!-- Step 4: Success Receipt -->
+        <div class="checkout-step-panel" id="panel-step-4">
+          <div class="success-banner">
+            <div class="success-ring-animation">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Inscription Successful</h3>
+            <p>Your order has been recorded into the private Telvyn Registry.</p>
+          </div>
+          
+          <div class="receipt-box">
+            <div class="receipt-header">
+              <span class="receipt-title">TELVYN REGISTRY</span>
+              <span class="receipt-id" id="receipt-id-val">#T-8924190</span>
+            </div>
+            <div class="receipt-meta">
+              <div>Date: <span id="receipt-date">July 23, 2026</span></div>
+              <div>Collector: <span id="receipt-name">Johnathan Doe</span></div>
+              <div>Address: <span id="receipt-address">128 Obsidian Way, Geneva</span></div>
+            </div>
+            <div class="receipt-divider"></div>
+            <div class="receipt-items-list" id="receipt-items-container">
+              <!-- JS builds items receipt list -->
+            </div>
+            <div class="receipt-divider"></div>
+            <div class="receipt-footer">
+              <span>Total investment:</span>
+              <span class="receipt-total" id="receipt-total-val">$0.00</span>
+            </div>
+          </div>
+
+          <div class="success-note">
+            <p><i class="fa-solid fa-circle-info"></i> As each piece is hand-crafted and forged individually, please allow 14 to 21 days for the forging and tuning process to complete. A tracking number will be securely delivered to your email.</p>
+          </div>
+
+          <div class="step-actions centered">
+            <button class="btn btn-primary" id="checkout-finish-btn">Return to Sanctuary</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
